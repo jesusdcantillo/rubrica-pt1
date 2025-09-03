@@ -1,0 +1,9 @@
+GET http://localhost:3000/convert/celsius-to-fahrenheit/97917
+
+###
+
+GET http://localhost:3000/convert/fahrenheit-to-celsius/0
+
+###
+
+GET http://localhost:3000/convert/km-to-miles/10
